@@ -1,6 +1,10 @@
-# KosalPortfolio
+# Kosal Pouy Portfolio
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.2.1.
+Personal portfolio showcasing my frontend development projects.
+
+## Technologies
+- Angular, SCSS, Bootstrap
+- SSR/SSG for SEO and performance
 
 ## Development server
 
